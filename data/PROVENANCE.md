@@ -5,7 +5,7 @@ This file is generated from the benchmark definition.
 ## Seeded synthetic reasoning bank (Mode B; Mode A uses only user-supplied reports)
 
 - Kind: `synthetic`
-- URL: https://github.com/pooriaarab/benchmark-ranking-stability/blob/main/scripts/gen-tasks.mjs
+- URL: https://github.com/itsryanarmani/benchmark-ranking-stability/blob/main/scripts/gen-tasks.mjs
 - Licence: `MIT`
 - Retrieved: 2026-10-15T00:00:00.000Z
 - How to get it: Run `node scripts/gen-tasks.mjs --seed 20261015 --split public`. Mode A reads the RunReport files supplied on its command line and downloads no data.

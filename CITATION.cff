@@ -3,14 +3,14 @@ message: "If you use this work, please cite it using the metadata below."
 title: "benchmark-ranking-stability"
 type: software
 authors:
-  - family-names: Arab
-    given-names: Pooria
+  - family-names: Armani
+    given-names: Ryan
     orcid: https://orcid.org/0009-0005-9964-6841
 version: "0.2.0"
 date-released: 2026-10-16
 license: MIT
 doi: 10.5281/zenodo.23422385
-repository-code: https://github.com/pooriaarab/benchmark-ranking-stability
+repository-code: https://github.com/itsryanarmani/benchmark-ranking-stability
 url: "https://private-repo-337e.com/benchmarks/benchmark-ranking-stability"
 abstract: "Bootstrap model ranking stability across task samples, repeated runs, and prompt variants."
 keywords:
@@ -23,8 +23,8 @@ preferred-citation:
   type: article
   title: "Benchmark Ranking Stability: Separating Score Order from Evidence"
   authors:
-    - family-names: Arab
-      given-names: Pooria
+    - family-names: Armani
+      given-names: Ryan
       orcid: https://orcid.org/0009-0005-9964-6841
   year: 2026
   doi: 10.5281/zenodo.23752419

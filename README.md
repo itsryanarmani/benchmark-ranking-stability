@@ -188,7 +188,7 @@ The package has no public leaderboard yet. No real-model results are published b
 
 ## Status
 
-Version 0.2.0 is alpha. Schemas and statistical output can change before 1.0. Report defects through [GitHub Issues](https://github.com/pooriaarab/benchmark-ranking-stability/issues).
+Version 0.2.0 is alpha. Schemas and statistical output can change before 1.0. Report defects through [GitHub Issues](https://github.com/itsryanarmani/benchmark-ranking-stability/issues).
 
 Public case studies are not yet published.
 
@@ -232,15 +232,15 @@ benchmark-ranking-stability has no verified real-model runs for version 0.2.0. T
 
 ## License
 
-[MIT](LICENSE) © Pooria Arab
+[MIT](LICENSE) © Ryan Armani
 
 ## Cite
 
 Please cite this package with its Zenodo DOI. The DOI below names all versions. GitHub also shows a "Cite this repository" box from `CITATION.cff`.
 
 ```bibtex
-@software{arab2026benchmarkrankingstability,
-  author  = {Arab, Pooria},
+@software{armani2026benchmarkrankingstability,
+  author  = {Armani, Ryan},
   title   = {benchmark-ranking-stability},
   year    = {2026},
   version = {0.2.0},
